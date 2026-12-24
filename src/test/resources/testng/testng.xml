@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestSuite">
+    <test name="LoginTests">
+        <classes>
+            <class name="com.ui.automation.tests.LoginPageTest" />
+            <class name="com.ui.automation.tests.AccountSummaryPageTest" />
+            <class name="com.ui.automation.tests.TransferMoneyPageTest" />
+            <class name="com.ui.automation.tests.ViewTransactionsPageTest" />
+        </classes>
+    </test>
+</suite>
